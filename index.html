@@ -2,6 +2,9 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
+    <!-- 朗读音源（百度翻译）对外部域 Referer 返回空响应，跨域 <audio> 必须不带 Referer。
+         ttsAudio.ts 另有一次运行时兜底，防止 Service Worker 缓存了旧版 index.html。 -->
+    <meta name="referrer" content="no-referrer" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#0f172a" />
     <meta name="description" content="英语入门学习帮：离线可用的 FSRS 间隔复习与场景对话 PWA" />
@@ -12,8 +15,8 @@
     <link rel="icon" type="image/png" href="./icons/192.png" />
     <link rel="apple-touch-icon" href="./icons/192.png" />
     <title>英语入门学习帮</title>
-    <script type="module" crossorigin src="./assets/index-auXxsz5X.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DBBl-ran.css">
+    <script type="module" crossorigin src="./assets/index-dCWb35iH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Nw7rqRee.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <div id="root"></div>
